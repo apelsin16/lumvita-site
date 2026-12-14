@@ -14,7 +14,7 @@
 <header><img src="../icon.png" alt=""><b>Lumvita</b></header>
 <nav class="lang"><a href="../uk/" hreflang="uk">Українська</a><a href="../en/" aria-current="page" hreflang="en">English</a><a href="../de/" hreflang="de">Deutsch</a></nav>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: 29 November 2026</p>
+<p class="muted">Last updated: 14 December 2026</p>
 
 <p>Lumvita is a healthy-lifestyle app: a daily calorie target, a food diary, water tracking with reminders and basic exercises. This policy explains what data the app stores, why, and how to delete it.</p>
 
@@ -27,16 +27,18 @@
 <li><b>Profile:</b> sex, date of birth, height, weight and its history, target weight, activity level, goal and pace, a pregnancy or breastfeeding flag, wake-up and bed times, interface language.</li>
 <li><b>Food:</b> diary entries (foods, portions, calories, protein, fat, carbohydrates) and custom foods you added.</li>
 <li><b>Water:</b> how much and when you drank, your own target and reminder settings.</li>
+<li><b>Body measurements:</b> waist, hips, neck, chest, thigh and arm circumference, if you enter them.</li>
+<li><b>Meal plan:</b> plan settings (budget, complexity, snacks, the “I don’t feel full” mode), products you exclude or prefer, foods you have at home, generated meal plans and shopping lists.</li>
 <li><b>Exercise:</b> workouts, sets, duration, estimated calories burned, the chosen programme and the outcome of the exercise-readiness questionnaire (only whether there are restrictions, not the answers themselves).</li>
 </ul>
 <p>Weight, food and workout data are health data. We process them only because you enter them yourself so that the app can calculate your targets and show your progress.</p>
 
 <h2>What we do not do</h2>
 <ul>
-<li>No ads, analytics, trackers or profiling.</li>
+<li>No ads, advertising trackers or profiling.</li>
 <li>We do not sell your data or share it with third parties for marketing.</li>
 <li>The app does not access your contacts, camera, microphone, location or files.</li>
-<li>Water reminders are scheduled on your phone; the server does not send them.</li>
+<li>Reminders (water, weight, food) are scheduled on your phone; the server does not send them.</li>
 </ul>
 
 <h2>Why we use your data</h2>
@@ -45,12 +47,18 @@
 <h2>Where your data is stored</h2>
 <p>Data is stored in a database run by <a href="https://supabase.com/privacy">Supabase</a>, acting as our data processor. Traffic between the app and the server is encrypted (HTTPS). Every user can only see their own records; database access rules enforce this. Servers may be located outside your country; transfers are covered by the safeguards in Supabase's terms (including the EU Standard Contractual Clauses).</p>
 
+<h2>AI meal plan (OpenAI)</h2>
+<p>When you tap “Generate” or “Replace” on the meal plan screen, our server sends <a href="https://openai.com/policies/privacy-policy/">OpenAI</a> only what is needed to compose the menu: calorie and protein/fat/carbohydrate targets, plan settings, excluded and preferred products, the foods you have at home and the names of recent dishes. We do not send your name, email, date of birth, sex, weight or any other identifiers. OpenAI acts as a processor and, under its API terms, does not use this data to train models. If you never generate a plan, nothing is sent.</p>
+
+<h2>App updates (Expo)</h2>
+<p>The app downloads updates through the <a href="https://expo.dev/privacy">Expo</a> service. Each update check sends a random installation identifier (not linked to your account), the app version and, if an update fails to start, the error text; Expo also sees your IP address. This is used only to deliver updates and diagnose failures.</p>
+
 <h2>How long we keep your data</h2>
 <p>As long as your account exists. When you delete your account, all data is removed from the database immediately; residual copies in the service's backups disappear within 30 days.</p>
 
 <h2 id="delete-account">Deleting your account and data</h2>
 <section class="box">
-<p><b>In the app:</b> Profile → “Delete account” → enter your password → “Delete for good”. The account and all data (profile, weight, diary, custom foods, water, workouts) are deleted immediately and permanently.</p>
+<p><b>In the app:</b> Profile → “Delete account” → enter your password → “Delete for good”. The account and all data (profile, weight, measurements, diary, custom foods, meal plans, foods at home, water, workouts) are deleted immediately and permanently.</p>
 <p><b>Without the app:</b> email <a href="mailto:info.lumvita@gmail.com?subject=Delete%20Lumvita%20account">info.lumvita@gmail.com</a> from the address you signed up with, with the subject “Delete Lumvita account”. We will delete the account and all data within 30 days and confirm by email.</p>
 <p>You can also delete individual records (meals, water, workouts) in the app at any time without deleting your account.</p>
 </section>
